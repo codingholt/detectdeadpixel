@@ -1,0 +1,7 @@
+# Dead Pixel Detector
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://deadpixeldetector.com/sitemap.xml

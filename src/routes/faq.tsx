@@ -42,8 +42,8 @@ const faqs = [
 export const Route = createFileRoute('/faq')({
   head: () => ({
     ...createPageMeta({
-      title: 'FAQ',
-      description: 'Frequently asked questions about dead pixels, stuck pixels, and how to use our free online screen test tool.',
+      title: 'Dead Pixel Check FAQ - Common Questions Answered',
+      description: 'Frequently asked questions about dead pixels, stuck pixels, and how to use our free online dead pixel test tool.',
       path: '/faq',
     }),
     scripts: [createFaqJsonLd(faqs)],

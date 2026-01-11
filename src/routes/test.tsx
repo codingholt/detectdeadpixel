@@ -5,8 +5,8 @@ import PixelTest from '../components/PixelTest'
 export const Route = createFileRoute('/test')({
   head: () => ({
     ...createPageMeta({
-      title: 'Pixel Test',
-      description: 'Run a full-screen test to check your display for dead or stuck pixels. Navigate through solid colors and patterns using keyboard or touch.',
+      title: 'Dead Pixel Test - Check Your Screen Now',
+      description: 'Free dead pixel test to check your monitor, laptop, or phone screen. Cycle through colors to detect dead and stuck pixels online.',
       path: '/test',
     }),
   }),

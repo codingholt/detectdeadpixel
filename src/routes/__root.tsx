@@ -21,9 +21,14 @@ export const Route = createRootRoute({
     ],
     links: [
       { rel: 'stylesheet', href: appCss },
-      { rel: 'icon', href: '/favicon.ico' },
+      { rel: 'icon', href: '/favicon.png' },
     ],
     scripts: [
+      {
+        src: 'https://analytics.detectdeadpixel.com/script.js',
+        defer: true,
+        'data-website-id': '3ed5d723-4b14-4888-bbf0-3790187f93e5',
+      },
       {
         type: 'application/ld+json',
         children: JSON.stringify({

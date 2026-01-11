@@ -5,7 +5,7 @@ interface PageMetaOptions {
   ogImage?: string
 }
 
-const BASE_URL = 'https://deadpixeldetector.com'
+const BASE_URL = 'https://detectdeadpixel.com'
 
 export function createPageMeta({ title, description, path = '', ogImage }: PageMetaOptions) {
   const url = `${BASE_URL}${path}`
@@ -69,5 +69,33 @@ export function createSoftwareAppJsonLd() {
       priceCurrency: 'USD',
     },
     description: 'Free online tool to detect dead or stuck pixels on any display.',
+  })
+}
+
+export interface ArticleJsonLdProps {
+  headline: string
+  datePublished: string
+  images?: string[]
+}
+
+export function createArticleJsonLd({ headline, datePublished, images = [] }: ArticleJsonLdProps) {
+  return createJsonLdScript({
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline,
+    datePublished,
+    image: images,
+    author: {
+      '@type': 'Organization',
+      name: 'Dead Pixel Detector',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'Dead Pixel Detector',
+      logo: {
+        '@type': 'ImageObject',
+        url: `${BASE_URL}/logo.png`, // Assuming we have one or will have one
+      },
+    },
   })
 }

@@ -6,8 +6,8 @@ import { ArrowRight, Monitor, Keyboard, Shield } from 'lucide-react'
 export const Route = createFileRoute('/')({
   head: () => ({
     ...createPageMeta({
-      title: 'Dead Pixel Detector - Screen Test Tool',
-      description: 'Test your monitor, laptop, or phone screen for dead or stuck pixels. Cycle through colors and patterns to identify display defects.',
+      title: 'Dead Pixel Test & Check - Free Online Screen Tool',
+      description: 'Check dead pixels on your monitor, laptop, iPhone, or Android. Free online dead pixel test tool to detect and identify stuck pixels instantly.',
       path: '/',
     }),
     scripts: [createSoftwareAppJsonLd()],
@@ -89,6 +89,12 @@ function HomePage() {
         <div className="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-foreground-muted">
           <p>Dead Pixel Detector</p>
           <div className="flex gap-6">
+            <Link 
+              to="/blog" 
+              className="hover:text-foreground transition-colors focus-visible:outline-none"
+            >
+              Guides
+            </Link>
             <Link 
               to="/faq" 
               className="hover:text-foreground transition-colors focus-visible:outline-none"

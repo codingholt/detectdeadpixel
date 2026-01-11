@@ -88,7 +88,7 @@ function BlogPost() {
 
           {/* Content */}
           <div 
-            className="prose prose-neutral dark:prose-invert max-w-none prose-headings:font-bold prose-headings:tracking-tight prose-a:text-primary prose-a:no-underline hover:prose-a:underline prose-img:rounded-xl"
+            className="prose max-w-none"
             dangerouslySetInnerHTML={{ __html: post.content || '' }} 
           />
 
